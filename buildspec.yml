@@ -1,0 +1,9 @@
+version: 0.2
+phases:
+build:
+commands:
+- IMAGE_URI=$(jq -r .ImageURI imageDetail.json)
+- printf '[{"name":"webapp","imageUri":"%s"}]' $IMAGE_URI > imagedefinitions.json
+artifacts:
+files:
+- imagedefinitions.json
