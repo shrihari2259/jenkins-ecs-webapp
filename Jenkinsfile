@@ -2,7 +2,7 @@ pipeline {
 agent any
 environment {
 AWS_REGION = 'ap-south-1'
-ACCOUNT_ID = 'YOUR_ACCOUNT_ID'
+ACCOUNT_ID = '430611186183
 REPO = 'jenkins-ecs-webapp'
 REGISTRY = "${ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com"
 }
